@@ -17,7 +17,7 @@ After this expanded pass, the shortlist stands at **five genuinely orphan antiba
 polyketides**: disciformycins A and B, korormicin A, sorangiolide B, and aplasmomycin. The four
 lucensimycins remain reclassified as no longer orphan, because [Xi et al. 2025 (JACS)](https://doi.org/10.1021/jacs.5c07754)
 published the biosynthetic gene cluster and type-I PKS assembly line for lucensimycin **A**, which
-builds the shared spirotetronate polyketide core of the whole family: per [Singh et al. 2009](https://doi.org/10.1021/np8005106),
+builds the shared spirotetronate polyketide core of the whole family: per [Singh et al. 2008](https://doi.org/10.1021/np8005106),
 lucensimycins D and E are N-acetyl-cysteine adducts of lucensimycin A and F and G are glycosides of
 D and E, so the shortlisted C/D/F/G are all tailored derivatives of that now-characterized A-derived
 core rather than independently orphan scaffolds. A **direct MIBiG 4.0 query
