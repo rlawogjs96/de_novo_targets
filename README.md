@@ -23,5 +23,12 @@ PKS retro pipeline blind.
 ## Provenance
 Screen over NPAtlas (31,656 orphan polyketides) + COCONUT (42,091 novel polyketides),
 scored for structural novelty vs characterized-BGC references, verified against isolation
-literature and MIBiG 4.0. All report citations resolve to real, non-retracted DOIs.
-See `reports/` and `code/README.md`.
+literature and MIBiG 4.0.
+
+Citation verification: the DOIs cited in `reports/deepdive_report.md` were checked with
+Crossref (`verify_dois`/`crossref_lookup`) during the 2026 deep-dive and each resolved to a
+real, non-retracted record at time of check; where a specific claim (not just the DOI) was
+load-bearing, the abstract was fetched and the claim confirmed against it. This does not
+certify every bibliographic detail (e.g. volume/page) in every file, and literature/database
+status is current only as of the mid-2026 sweep — re-verify before committing experimental
+effort. See `reports/` and `code/README.md`.
